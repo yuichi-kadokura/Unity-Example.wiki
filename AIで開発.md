@@ -18,11 +18,27 @@ Run unity self-update to update. Disable this check with unity config update-che
 ```
 
 ## Unity CLIとClineをUnity MCPで接続する作業
+- ログインしてpipelineをインストール
+```
+cd "C:\UnityProjects\GravityBall"
+unity auth login
+unity pipeline install
+unity pipeline editors
+```
 
 ```
 unity mcp configure cline
 unity mcp configure --list
 ```
+
+## Clineでモデルを変更する
+1. VS CodeでClineを開く。
+2. 歯車アイコンからAPI設定を開く。
+3. Model の選択欄を開く。
+4. gemini-4-neon から gemini-3.8-flash に変更する。
+5. 保存する。
+
+## 確認
 
 - Clineのチャット欄
 ```
