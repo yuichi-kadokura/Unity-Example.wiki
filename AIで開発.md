@@ -99,3 +99,26 @@ Unity Editorとの接続状態
 今回は確認だけにしてください。
 シーンの変更やオブジェクトの作成は行わないでください。
 ```
+```
+### 1. Unity Editorとの接続状態
+- __接続ステータス__: __接続成功・正常稼働中（Ready）__
+---
+### 2. 現在開いているUnityプロジェクトの情報
+- __プロジェクト名__: `Balls2`
+---
+### 利用可能なUnity MCPツールの一覧
+Unity MCPサーバー（`unity.exe mcp --tool-groups`）を介して、現在以下のツールグループ（コマンド群）が利用可能となっています：
+1. __`gameobject`__: GameObjectの生成、検索、変形（Position/Rotation/Scale）、階層移動、削除
+2. __`component`__: GameObjectへのコンポーネント追加・プロパティ取得/設定・削除
+3. __`scene`__: シーンの新規作成、保存、オープン、アクティブシーン情報の取得
+4. __`asset`__: アセット（マテリアル・プレハブ・テクスチャ等）の作成・検索・インポート・リロード
+5. __`editor` / `editor_playmode`__: PlayMode（再生/一時停止/コマ送り）の制御、ダイアログ応答
+6. __`console`__: コンソールログ、警告、エラーメッセージの検索・取得
+7. __`script`__: C#コードの即時評価（eval）、再読み込み、コンパイルエラーのチェック
+8. __`prefab`__: プレハブのインスタンス化、アセットの適用・解除・編集
+9. __`material`__: マテリアルのプロパティ・シェーダーの変更
+10. __`test`__: EditMode / PlayMode のユニットテスト実行および結果報告
+11. __`build` / `build_target`__: プロジェクトビルドの実行・ターゲット設定
+12. __`animation` / `animation_animator`__: Animator Controller・ステート・遷移の編集
+13. __`settings`__: プロジェクト設定（Physics, Quality, Audio, Graphics, Input等）の取得・変更
+```
